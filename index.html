@@ -121,9 +121,13 @@ h2{margin:0 0 8px;font:italic 400 clamp(28px,3.4vw,40px)/1.05 "Bodoni Moda",seri
 .leaf .side{position:sticky;top:28px}
 .look p{margin:0 0 1.1em;max-width:40em}
 .wob{font-weight:700;color:#fff;text-shadow:0 0 10px rgba(236,232,255,.45),0 0 2px rgba(255,255,255,.6)}
-.wob>span{display:inline-block;animation:wob 2.6s ease-in-out var(--d,0s) infinite}
-@keyframes wob{0%,100%{transform:translate(0,0) rotate(0)}25%{transform:translate(.6px,-1px) rotate(-.6deg)}50%{transform:translate(-.5px,.8px) rotate(.5deg)}75%{transform:translate(.4px,-.4px) rotate(-.3deg)}}
-@media(prefers-reduced-motion:reduce){.wob>span{animation:none}}
+.wob>span{position:relative;display:inline-block}
+.wob>span::before,.wob>span::after{content:attr(data-t);position:absolute;left:0;top:0;pointer-events:none;opacity:0;white-space:nowrap}
+.wob>span::before{color:#d23a8c;transform:translateX(-2px)}
+.wob>span::after{color:#9fd8ff;transform:translateX(2px)}
+.wob.zap>span::before{opacity:.85;animation:hz1 .36s steps(2,end)}
+.wob.zap>span::after{opacity:.7;animation:hz2 .36s steps(2,end)}
+@media(prefers-reduced-motion:reduce){.wob>span::before,.wob>span::after{display:none}}
 
 .bond{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:32px;align-items:center}
 .bpic{position:relative}
@@ -341,8 +345,8 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
   <div class="wrap leaf">
     <div class="side"><h2 class="foil">Aspetto</h2><p class="sub">외관</p></div>
     <div class="look">
-      <p><b class="wob"><span style="--d:0.37s">짙은</span> <span style="--d:0.60s">보랏빛</span></b>의 <b class="wob"><span style="--d:0.74s">헝클어진</span> <span style="--d:0.97s">머리</span></b>를 낮게 묶어 <b class="wob"><span style="--d:1.11s">짧은</span> <span style="--d:1.34s">꽁지</span></b>가 나 있고, <b class="wob"><span style="--d:1.48s">긴</span> <span style="--d:1.71s">앞머리</span></b>가 눈가를 반쯤 가린다. 눈동자는 <b class="wob"><span style="--d:1.85s">자색과</span> <span style="--d:2.08s">흑색</span></b> 사이를 오가며, <b class="wob"><span style="--d:0.02s">눈</span> <span style="--d:0.25s">밑에</span> <span style="--d:0.48s">짙은</span> <span style="--d:0.71s">그늘과</span> <span style="--d:0.94s">작은</span> <span style="--d:1.17s">점</span></b>이 하나 있다. <b class="wob"><span style="--d:0.39s">핏기</span> <span style="--d:0.62s">없는</span> <span style="--d:0.85s">회백색</span> <span style="--d:1.08s">피부에</span></b> 입을 벌리면 송곳니가 드러난다.</p>
-      <p><b class="wob"><span style="--d:0.76s">은빛</span> <span style="--d:0.99s">십자가</span> <span style="--d:1.22s">귀걸이와</span> <span style="--d:1.45s">이어커프,</span> <span style="--d:1.68s">은색</span> <span style="--d:1.91s">인식표</span> <span style="--d:2.14s">두</span> <span style="--d:2.37s">장</span></b>을 걸었고, 은반지를 끼었으며 손톱 하나만 자홍색으로 칠했다. 깔끔하게 검정색 목티를 입고 그 위에 뱀파이어의 정석 셔츠를 입곤, 주름진 하카마풍 하의를 입는다.</p>
+      <p><b class="wob"><span data-t="짙은">짙은</span> <span data-t="보랏빛">보랏빛</span></b>의 <b class="wob"><span data-t="헝클어진">헝클어진</span> <span data-t="머리">머리</span></b>를 낮게 묶어 <b class="wob"><span data-t="짧은">짧은</span> <span data-t="꽁지">꽁지</span></b>가 나 있고, <b class="wob"><span data-t="긴">긴</span> <span data-t="앞머리">앞머리</span></b>가 눈가를 반쯤 가린다. 눈동자는 <b class="wob"><span data-t="자색과">자색과</span> <span data-t="흑색">흑색</span></b> 사이를 오가며, <b class="wob"><span data-t="눈">눈</span> <span data-t="밑에">밑에</span> <span data-t="짙은">짙은</span> <span data-t="그늘과">그늘과</span> <span data-t="작은">작은</span> <span data-t="점">점</span></b>이 하나 있다. <b class="wob"><span data-t="핏기">핏기</span> <span data-t="없는">없는</span> <span data-t="회백색">회백색</span> <span data-t="피부에">피부에</span></b> 입을 벌리면 송곳니가 드러난다.</p>
+      <p><b class="wob"><span data-t="은빛">은빛</span> <span data-t="십자가">십자가</span> <span data-t="귀걸이와">귀걸이와</span> <span data-t="이어커프,">이어커프,</span> <span data-t="은색">은색</span> <span data-t="인식표">인식표</span> <span data-t="두">두</span> <span data-t="장">장</span></b>을 걸었고, 은반지를 끼었으며 손톱 하나만 자홍색으로 칠했다. 깔끔하게 검정색 목티를 입고 그 위에 뱀파이어의 정석 셔츠를 입곤, 주름진 하카마풍 하의를 입는다.</p>
     </div>
   </div>
 </section>
@@ -353,10 +357,10 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
   <div class="wrap leaf">
     <div class="side"><h2 class="foil">Indole</h2><p class="sub">성격</p></div>
     <div class="traits">
-      <div class="trait"><h3><i>i.</i>뚱한</h3><p><b class="wob"><span style="--d:0.41s">느릿하고</span> <span style="--d:0.64s">낮은</span> <span style="--d:0.87s">말투에</span> <span style="--d:1.10s">표정</span> <span style="--d:1.33s">변화가</span> <span style="--d:1.56s">거의</span> <span style="--d:1.79s">없어</span></b> 늘 뚱해 보인다. 화를 내는 법이 없는데, <b class="wob"><span style="--d:0.82s">본인</span> <span style="--d:1.05s">말로는</span> <span style="--d:1.28s">수행</span> <span style="--d:1.51s">중이라서.</span></b></p></div>
-      <div class="trait"><h3><i>ii.</i>엉뚱한</h3><p>조용히 있다가도 <b class="wob"><span style="--d:1.23s">독초의</span> <span style="--d:1.46s">성분이나</span> <span style="--d:1.69s">광합성</span> <span style="--d:1.92s">이야기</span></b>만 나오면 갑자기 진지하게 길게 늘어놓는다.</p></div>
-      <div class="trait"><h3><i>iii.</i>집요한</h3><p>흥미가 생긴 상대에게는 <b class="wob"><span style="--d:1.64s">소리</span> <span style="--d:1.87s">없이</span> <span style="--d:2.10s">따라붙어</span> <span style="--d:2.33s">묻고</span> <span style="--d:2.56s">만지며,</span></b> 거절당해도 다음 날 또 나타난다.</p></div>
-      <div class="trait"><h3><i>iv.</i>다 기억하는</h3><p>누가 언제 어디서 무엇을 했는지 <b class="wob"><span style="--d:2.05s">전부</span> <span style="--d:2.28s">기억해</span> <span style="--d:2.51s">두었다가</span> <span style="--d:0.14s">필요할</span> <span style="--d:0.37s">때만</span> <span style="--d:0.60s">꺼낸다.</span></b> 말끝을 자주 흐리고, 질문에는 질문으로 되받아친다.</p></div>
+      <div class="trait"><h3><i>i.</i>뚱한</h3><p><b class="wob"><span data-t="느릿하고">느릿하고</span> <span data-t="낮은">낮은</span> <span data-t="말투에">말투에</span> <span data-t="표정">표정</span> <span data-t="변화가">변화가</span> <span data-t="거의">거의</span> <span data-t="없어">없어</span></b> 늘 뚱해 보인다. 화를 내는 법이 없는데, <b class="wob"><span data-t="본인">본인</span> <span data-t="말로는">말로는</span> <span data-t="수행">수행</span> <span data-t="중이라서.">중이라서.</span></b></p></div>
+      <div class="trait"><h3><i>ii.</i>엉뚱한</h3><p>조용히 있다가도 <b class="wob"><span data-t="독초의">독초의</span> <span data-t="성분이나">성분이나</span> <span data-t="광합성">광합성</span> <span data-t="이야기">이야기</span></b>만 나오면 갑자기 진지하게 길게 늘어놓는다.</p></div>
+      <div class="trait"><h3><i>iii.</i>집요한</h3><p>흥미가 생긴 상대에게는 <b class="wob"><span data-t="소리">소리</span> <span data-t="없이">없이</span> <span data-t="따라붙어">따라붙어</span> <span data-t="묻고">묻고</span> <span data-t="만지며,">만지며,</span></b> 거절당해도 다음 날 또 나타난다.</p></div>
+      <div class="trait"><h3><i>iv.</i>다 기억하는</h3><p>누가 언제 어디서 무엇을 했는지 <b class="wob"><span data-t="전부">전부</span> <span data-t="기억해">기억해</span> <span data-t="두었다가">두었다가</span> <span data-t="필요할">필요할</span> <span data-t="때만">때만</span> <span data-t="꺼낸다.">꺼낸다.</span></b> 말끝을 자주 흐리고, 질문에는 질문으로 되받아친다.</p></div>
       <div class="trait"><h3><i>v.</i>소시민적인</h3><p>2500년을 살았으면서 바라는 건 작다. 조용한 방, 반쯤 찬 은단 케이스, 아무도 문을 두드리지 않는 밤. 큰일에는 끼지 않으려 하고, 손해 보는 건 질색하며, 남의 일에는 "제가 왜요?"부터 나온다.</p></div>
     </div>
   </div>
@@ -399,9 +403,9 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
     <div class="notes">
       <div class="bday"><b class="foil">21&ensp;VI</b><span>6월 21일</span></div>
       <ul>
-        <li>이름난 귀족 뱀파이어 가문에서 태어났다. 긴 이름은 가문의 뱀파이어들이 하나씩 붙여 준 것으로, <b class="wob"><span style="--d:0.29s">하나같이</span> <span style="--d:0.58s">그의</span> <span style="--d:0.87s">불도를</span> <span style="--d:1.16s">비웃는</span> <span style="--d:1.45s">이름이다.</span></b></li>
-        <li>피암메타는 <b class="wob"><span style="--d:1.74s">꺼지지</span> <span style="--d:2.03s">않을</span> <span style="--d:2.32s">작은</span> <span style="--d:0.01s">불꽃,</span></b> 오르텐시아는 <b class="wob"><span style="--d:0.30s">가문의</span> <span style="--d:0.59s">정원,</span></b> 프란체스카는 <b class="wob"><span style="--d:0.88s">다른</span> <span style="--d:1.17s">신의</span> <span style="--d:1.46s">성인,</span></b> 벨라돈나는 <b class="wob"><span style="--d:1.75s">독초.</span> <span style="--d:2.04s">열반에</span> <span style="--d:2.33s">들지</span> <span style="--d:0.02s">말고,</span> <span style="--d:0.31s">가문을</span> <span style="--d:0.60s">떠나지</span> <span style="--d:0.89s">말고,</span> <span style="--d:1.18s">부처</span> <span style="--d:1.47s">말고</span> <span style="--d:1.76s">다른</span> <span style="--d:2.05s">신</span> <span style="--d:2.34s">아래</span> <span style="--d:0.03s">있다가,</span> <span style="--d:0.32s">피</span> <span style="--d:0.61s">대신</span> <span style="--d:0.90s">독이나</span> <span style="--d:1.19s">마시라는</span> <span style="--d:1.48s">뜻이다.</span></b></li>
-        <li><b class="wob"><span style="--d:1.77s">불교에</span> <span style="--d:2.06s">귀의했다.</span></b> 피를 마시지 않는 이유를 물으면 "계율이라서요"라고 답한다.</li>
+        <li>이름난 귀족 뱀파이어 가문에서 태어났다. 긴 이름은 가문의 뱀파이어들이 하나씩 붙여 준 것으로, <b class="wob"><span data-t="하나같이">하나같이</span> <span data-t="그의">그의</span> <span data-t="불도를">불도를</span> <span data-t="비웃는">비웃는</span> <span data-t="이름이다.">이름이다.</span></b></li>
+        <li>피암메타는 <b class="wob"><span data-t="꺼지지">꺼지지</span> <span data-t="않을">않을</span> <span data-t="작은">작은</span> <span data-t="불꽃,">불꽃,</span></b> 오르텐시아는 <b class="wob"><span data-t="가문의">가문의</span> <span data-t="정원,">정원,</span></b> 프란체스카는 <b class="wob"><span data-t="다른">다른</span> <span data-t="신의">신의</span> <span data-t="성인,">성인,</span></b> 벨라돈나는 <b class="wob"><span data-t="독초.">독초.</span> <span data-t="열반에">열반에</span> <span data-t="들지">들지</span> <span data-t="말고,">말고,</span> <span data-t="가문을">가문을</span> <span data-t="떠나지">떠나지</span> <span data-t="말고,">말고,</span> <span data-t="부처">부처</span> <span data-t="말고">말고</span> <span data-t="다른">다른</span> <span data-t="신">신</span> <span data-t="아래">아래</span> <span data-t="있다가,">있다가,</span> <span data-t="피">피</span> <span data-t="대신">대신</span> <span data-t="독이나">독이나</span> <span data-t="마시라는">마시라는</span> <span data-t="뜻이다.">뜻이다.</span></b></li>
+        <li><b class="wob"><span data-t="불교에">불교에</span> <span data-t="귀의했다.">귀의했다.</span></b> 피를 마시지 않는 이유를 물으면 "계율이라서요"라고 답한다.</li>
         <li>피를 마시지 않아 아주 천천히 말라 갔고, 2500살에 죽었다. 이미 죽은 몸이다.</li>
         <li>은단을 염주알처럼 하나씩 입에 굴리며 염불을 왼다.</li>
         <li>이곳을 연옥이라 부르면 "중음이라니까요..." 하고 굳이 고쳐 말한다.</li>
@@ -540,6 +544,7 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
   addEventListener('click',e=>{if(!e.target.closest('button'))burst(e.clientX,e.clientY,14)});
   const hd=document.getElementById('handan');setTimeout(()=>hd.classList.add('in'),2200);setTimeout(()=>hd.classList.add('lit'),3300);
   if(!still){const hs=[...hd.querySelectorAll('.hj span, .gl')];setTimeout(()=>setInterval(()=>{const n=Math.random()<.3?2:1;for(let k=0;k<n;k++){const el=hs[Math.floor(Math.random()*hs.length)];el.classList.remove('zap');void el.offsetWidth;el.classList.add('zap');setTimeout(()=>el.classList.remove('zap'),400)}},850),3600)}
+  if(!still){const wobs=[...document.querySelectorAll('.wob')];setInterval(()=>{const vis=wobs.filter(w=>{const r=w.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight});if(!vis.length)return;const n=Math.random()<.35?2:1;for(let k=0;k<n;k++){const el=vis[Math.floor(Math.random()*vis.length)];el.classList.remove('zap');void el.offsetWidth;el.classList.add('zap');setTimeout(()=>el.classList.remove('zap'),400)}},700)}
   let lastT=0;
   addEventListener('pointermove',e=>{if(still)return;const now=performance.now();if(now-lastT<28)return;lastT=now;trail.push({x:e.clientX,y:e.clientY,life:1,r:2+Math.random()*4,dx:(Math.random()-.5)*.6,dy:-Math.random()*.6-.2});if(trail.length>60)trail.shift()},{passive:true});
 }
