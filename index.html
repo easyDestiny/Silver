@@ -168,13 +168,13 @@ h2{margin:0 0 8px;font:italic 400 clamp(28px,3.4vw,40px)/1.05 "Bodoni Moda",seri
 .bday{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin-bottom:18px}
 .bday b{font:italic 400 clamp(32px,4vw,46px)/1 "Bodoni Moda",serif}
 .bday span{color:var(--soft)}
-.items{display:grid;grid-template-columns:minmax(0,1fr);gap:0;max-width:40em;border-bottom:1px solid var(--line)}
-.item{display:grid;grid-template-columns:6.2em 7.5em minmax(0,1fr);align-items:baseline;gap:0 14px;padding:7px 0;border-top:1px solid var(--line)}
-@media(max-width:600px){.item{grid-template-columns:5.4em minmax(0,1fr)}.item p{grid-column:2}}
+.items{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 18px}
+.item{position:relative;padding:9px 0;border-top:1px solid var(--line)}
+.item small{position:absolute;right:0;top:12px}
 .item small{color:#c4b2e6 !important}
-.item small{font:italic 13px "Bodoni Moda",serif;color:var(--soft)}
-.item h3{margin:0;font:500 15px "Hahmlet",serif;white-space:nowrap}
-.item p{margin:0;color:var(--soft);font-size:13.5px;line-height:1.55}
+.item small{font:italic 14px "Bodoni Moda",serif;color:var(--soft)}
+.item h3{margin:0 0 1px;font:500 17px "Hahmlet",serif}
+.item p{margin:0;color:var(--soft);font-size:14px}
 footer{position:relative;border-top:1px solid var(--line);color:var(--soft);font-size:14px;text-align:center;background:rgba(11,10,16,.6)}
 footer p{margin:0}
 .tension{max-width:290px;margin:0 auto 56px;opacity:.55}
