@@ -257,7 +257,7 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
       <h1 class="foil">Fiammetta Ortensia Francesca Belladonna</h1>
       <p class="kn">피암메타 오르텐시아 프란체스카 벨라돈나</p>
       <p class="catch foil">혀 밑에서 녹는 은빛 낮</p>
-      <blockquote>" 은단 하나 드실래요? 염불할 때 하나씩 굴리는 거라 많이는 못 드려요. "</blockquote>
+      <blockquote>" 뱀파이어가 개종해도 되냐고요? 무례하네요. "</blockquote>
     </div>
     <div class="stage">
       <div class="halo" aria-hidden="true"></div>
@@ -349,7 +349,7 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
         <li>피를 마시지 않아 아주 천천히 말라 갔고, 2500살에 죽었다. 이미 죽은 몸이다.</li>
         <li>은단을 염주알처럼 하나씩 굴리며 염불을 왼다. 다 굴린 알은 입에 넣는다.</li>
         <li>이곳을 연옥이라 부르면 "중음이라니까요..." 하고 굳이 고쳐 말한다.</li>
-        <li>살아 있을 땐 인간 세상에서 해커로 꽤 잘 먹고살았다. 무용을 하며, 식물학과 화학을 좋아한다.</li>
+        <li>식물학과 화학 박사다. 살아 있을 땐 인간 세상에서 해커로 꽤 잘 먹고살았고, 무용도 한다.</li>
         <li>흡연자다. 오계에 담배는 없다고 우긴다. 냄새는 은단으로 가린다.</li>
         <li>십자가 귀걸이를 하고 다닌다. 물으면 "안 아프니까요. 그냥 예뻐서요."</li>
       </ul>
@@ -477,7 +477,7 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
 
   const mini=document.getElementById('mini'),say=document.getElementById('say');
   mini.querySelector('img').src=document.getElementById('miniSrc').src;
-  const lines=["...왜요. 죽은 사람 처음 봐요?","은단 하나 드실래요? 아, 이제 저도 소용없지만...","여기요? 연옥 아니고 중음이라니까요...","피요? ...안 먹는다니까요. 계율이라서요. 그래서 이렇게 된 거구.","나무아미타불... 음. 방금 그거 세 번째 은단이었어요.","그대, 방금 제 이름 불렀어요? ...아니면 됐구요.","뭐, 귀찮게 굴지 마세요... 아니 뭐, 조금은 괜찮구."];
+  const lines=["...왜요. 죽은 사람 처음 봐요?","은단 하나 드실래요? 아, 이제 저도 소용없지만...","여기요? 연옥 아니고 중음이라니까요...","피요? ...안 먹는다니까요. 계율이라서요. 그래서 이렇게 된 거구.","나무아미타불... 음. 방금 그거 세 번째 은단이었어요.","그대, 방금 제 이름 불렀어요? ...아니면 됐구요.","뱀파이어가 개종해도 되냐고요? ...무례하네요.","이 풀이요? 먹으면 죽어요. 아, 저는 이미 죽었구나.","뭐, 귀찮게 굴지 마세요... 아니 뭐, 조금은 괜찮구."];
   let li=-1,sayT;
   mini.addEventListener('click',e=>{e.stopPropagation();li=(li+1)%lines.length;say.textContent=lines[li];say.classList.add('on');mini.classList.remove('pop');void mini.offsetWidth;mini.classList.add('pop');clearTimeout(sayT);sayT=setTimeout(()=>say.classList.remove('on'),3800);burst(e.clientX,e.clientY,10)});
   const burst=(bx,by,n)=>{if(still)return;for(let i=0;i<n;i++){const a=Math.random()*6.283,sp=Math.random()*2.2+.8;trail.push({x:bx,y:by,life:1,r:3+Math.random()*5,dx:Math.cos(a)*sp,dy:Math.sin(a)*sp-.6})}};
