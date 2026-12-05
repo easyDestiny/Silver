@@ -233,6 +233,8 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
 .handan .rule2{position:relative;width:min(220px,50vw);height:1px;margin:26px auto;background:linear-gradient(90deg,transparent,#a5aaa5,transparent)}
 .handan .mean{position:relative;margin:0;font:500 clamp(16px,2.2vw,21px)/1.6 "Noto Serif KR",serif;letter-spacing:.08em}
 .handan .orig{position:relative;margin:14px 0 0;color:var(--soft);font:300 13px/1.7 "Hahmlet",serif;letter-spacing:.06em}
+.handan .born{position:relative;margin:10px 0 0;color:#b99be0;font:500 14px/1.7 "Hahmlet",serif;letter-spacing:.08em;text-shadow:0 0 12px rgba(160,110,220,.45);opacity:0;transition:opacity 2.2s ease 3.6s}
+.handan.in .born{opacity:1}
 .handan .mean,.handan .hg,.handan .orig,.handan .rule2{opacity:0;transition:opacity 2s ease 2.2s}
 .handan.in .mean,.handan.in .hg,.handan.in .orig,.handan.in .rule2{opacity:1}
 @media(prefers-reduced-motion:reduce){.handan .hj span{opacity:1;filter:none;transform:none;animation:none!important}.handan .mean,.handan .hg,.handan .orig,.handan .rule2{opacity:1;transition:none}}
@@ -286,9 +288,7 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
   <div class="rule2" aria-hidden="true"></div>
   <p class="mean">인생의 부귀영화가 덧없고 허황함.</p>
   <p class="orig">한단 땅 주막, 기장밥 한 솥 익는 사이에 꾼 한평생의 꿈</p>
-  <a class="cue" href="#top" aria-label="아래로">
-    <span></span>
-  </a>
+  <p class="born">그 사이를 가르고 태어나 버린 그는···.</p>
 </section>
 
 <header class="band hero" id="top">
