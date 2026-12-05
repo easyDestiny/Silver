@@ -214,9 +214,13 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
 
 
 /* handan typography */
-.handan{position:relative;text-align:center;background:rgba(9,9,12,.72);border-block:1px solid var(--line);padding:clamp(70px,11vw,140px) 16px;overflow:hidden}
-.handan::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 55% at 50% 50%,rgba(150,120,190,.16),transparent 70%)}
-.handan .hj{position:relative;display:flex;justify-content:center;gap:clamp(6px,2.4vw,26px);margin:0;font:200 clamp(54px,13vw,128px)/1 "Noto Serif KR",serif}
+.handan{position:relative;min-height:100svh;display:grid;place-content:center;text-align:center;background:linear-gradient(180deg,rgba(9,9,12,.55),rgba(9,9,12,.78) 70%,var(--bg));padding:90px 16px 110px;overflow:hidden}
+.handan .cue{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);width:26px;height:42px;border:1px solid rgba(220,220,228,.5);border-radius:14px;opacity:0;transition:opacity 2s ease 3.4s}
+.handan.in .cue{opacity:1}
+.handan .cue span{position:absolute;left:50%;top:8px;width:3px;height:8px;margin-left:-1.5px;border-radius:2px;background:#eef1ea;animation:cue 1.8s ease-in-out infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+.handan::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 75% 40% at 50% 47%,rgba(8,8,11,.78),rgba(8,8,11,.35) 70%,transparent 100%)}
+.handan .hj{position:relative;display:flex;justify-content:center;gap:clamp(6px,2.4vw,26px);margin:0;font:200 clamp(64px,17vw,150px)/1 "Noto Serif KR",serif}
 .handan .hj span{display:inline-block;background:var(--foil);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;opacity:0;filter:blur(14px);transform:translateY(18px)}
 .handan.in .hj span{animation:dreamIn 2.4s cubic-bezier(.2,.7,.2,1) forwards,drift 7s ease-in-out infinite}
 .handan.in .hj span:nth-child(2){animation-delay:.45s,2.85s}
@@ -224,7 +228,7 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
 .handan.in .hj span:nth-child(4){animation-delay:1.35s,3.75s}
 .handan.in .hj span:nth-child(1){animation-delay:0s,2.4s}
 @keyframes dreamIn{to{opacity:1;filter:blur(0);transform:none}}
-@keyframes drift{0%,100%{opacity:1;filter:blur(0);transform:none}50%{opacity:.55;filter:blur(2.5px);transform:translateY(-6px)}}
+@keyframes drift{0%,100%{opacity:1;filter:blur(0);transform:none}50%{opacity:.7;filter:blur(1.2px);transform:translateY(-6px)}}
 .handan .hg{position:relative;margin:22px 0 0;font:300 clamp(14px,1.8vw,17px) "Hahmlet",serif;letter-spacing:1.2em;padding-left:1.2em;color:#cfcfd6}
 .handan .rule2{position:relative;width:min(220px,50vw);height:1px;margin:26px auto;background:linear-gradient(90deg,transparent,#a5aaa5,transparent)}
 .handan .mean{position:relative;margin:0;font:500 clamp(16px,2.2vw,21px)/1.6 "Noto Serif KR",serif;letter-spacing:.08em}
@@ -276,7 +280,18 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
   </div>
 </div>
 
-<header class="band hero">
+<section class="handan" id="handan" aria-label="한단지몽">
+  <p class="hj" lang="zh-Hant"><span>邯</span><span>鄲</span><span>之</span><span>夢</span></p>
+  <p class="hg">한단지몽</p>
+  <div class="rule2" aria-hidden="true"></div>
+  <p class="mean">인생의 부귀영화가 덧없고 허황함.</p>
+  <p class="orig">한단 땅 주막, 기장밥 한 솥 익는 사이에 꾼 한평생의 꿈</p>
+  <a class="cue" href="#top" aria-label="아래로">
+    <span></span>
+  </a>
+</section>
+
+<header class="band hero" id="top">
   <div class="sky" aria-hidden="true"></div>
   <canvas id="dust" aria-hidden="true"></canvas>
   <div class="wrap">
@@ -309,14 +324,6 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
   </dl></div>
 </section>
 
-
-<section class="handan" id="handan" aria-label="한단지몽">
-  <p class="hj" lang="zh-Hant"><span>邯</span><span>鄲</span><span>之</span><span>夢</span></p>
-  <p class="hg">한단지몽</p>
-  <div class="rule2" aria-hidden="true"></div>
-  <p class="mean">인생의 부귀영화가 덧없고 허황함.</p>
-  <p class="orig">한단 땅 주막, 기장밥 한 솥 익는 사이에 꾼 한평생의 꿈</p>
-</section>
 
 <main>
 <section class="band" id="look">
@@ -520,7 +527,7 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
   mini.addEventListener('click',e=>{e.stopPropagation();li=(li+1)%lines.length;say.textContent=lines[li];say.classList.add('on');mini.classList.remove('pop');void mini.offsetWidth;mini.classList.add('pop');clearTimeout(sayT);sayT=setTimeout(()=>say.classList.remove('on'),3800);burst(e.clientX,e.clientY,10)});
   const burst=(bx,by,n)=>{if(still)return;for(let i=0;i<n;i++){const a=Math.random()*6.283,sp=Math.random()*2.2+.8;trail.push({x:bx,y:by,life:1,r:3+Math.random()*5,dx:Math.cos(a)*sp,dy:Math.sin(a)*sp-.6})}};
   addEventListener('click',e=>{if(!e.target.closest('button'))burst(e.clientX,e.clientY,14)});
-  const hd=document.getElementById('handan');if('IntersectionObserver' in window){const hio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){hd.classList.add('in');hio.disconnect()}}),{threshold:.35});hio.observe(hd)}else hd.classList.add('in');
+  const hd=document.getElementById('handan');setTimeout(()=>hd.classList.add('in'),2200);
   let lastT=0;
   addEventListener('pointermove',e=>{if(still)return;const now=performance.now();if(now-lastT<28)return;lastT=now;trail.push({x:e.clientX,y:e.clientY,life:1,r:2+Math.random()*4,dx:(Math.random()-.5)*.6,dy:-Math.random()*.6-.2});if(trail.length>60)trail.shift()},{passive:true});
 }
