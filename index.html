@@ -120,9 +120,10 @@ h2{margin:0 0 8px;font:italic 400 clamp(28px,3.4vw,40px)/1.05 "Bodoni Moda",seri
 .leaf{display:grid;grid-template-columns:minmax(0,16em) minmax(0,1fr);gap:24px 56px;align-items:start}
 .leaf .side{position:sticky;top:28px}
 .look p{margin:0 0 1.1em;max-width:40em}
-.wob{display:inline-block;font-weight:700;color:#fff;text-shadow:0 0 10px rgba(236,232,255,.45),0 0 2px rgba(255,255,255,.6);animation:wob 2.6s ease-in-out var(--d,0s) infinite}
+.wob{font-weight:700;color:#fff;text-shadow:0 0 10px rgba(236,232,255,.45),0 0 2px rgba(255,255,255,.6)}
+.wob>span{display:inline-block;animation:wob 2.6s ease-in-out var(--d,0s) infinite}
 @keyframes wob{0%,100%{transform:translate(0,0) rotate(0)}25%{transform:translate(.6px,-1px) rotate(-.6deg)}50%{transform:translate(-.5px,.8px) rotate(.5deg)}75%{transform:translate(.4px,-.4px) rotate(-.3deg)}}
-@media(prefers-reduced-motion:reduce){.wob{animation:none}}
+@media(prefers-reduced-motion:reduce){.wob>span{animation:none}}
 
 .bond{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:32px;align-items:center}
 .bpic{position:relative}
@@ -291,8 +292,8 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
   <div class="wrap leaf">
     <div class="side"><h2 class="foil">Aspetto</h2><p class="sub">외관</p></div>
     <div class="look">
-      <p><b class="wob" style="--d:0.37s">짙은 보랏빛</b>의 <b class="wob" style="--d:0.74s">헝클어진 머리</b>를 낮게 묶어 <b class="wob" style="--d:1.11s">짧은 꽁지</b>가 나 있고, <b class="wob" style="--d:1.48s">긴 앞머리</b>가 눈가를 반쯤 가린다. 눈동자는 <b class="wob" style="--d:1.85s">자색과 흑색</b> 사이를 오가며, <b class="wob" style="--d:0.02s">눈 밑에 짙은 그늘과 작은 점</b>이 하나 있다. <b class="wob" style="--d:0.39s">핏기 없는 회백색 피부에</b> 입을 벌리면 송곳니가 드러난다.</p>
-      <p><b class="wob" style="--d:0.76s">은빛 십자가 귀걸이와 이어커프, 은색 인식표 두 장</b>을 걸었고, 은반지를 끼었으며 손톱 하나만 자홍색으로 칠했다. 깔끔하게 검정색 목티를 입고 그 위에 뱀파이어의 정석 셔츠를 입곤, 주름진 하카마풍 하의를 입는다.</p>
+      <p><b class="wob"><span style="--d:0.37s">짙은</span> <span style="--d:0.60s">보랏빛</span></b>의 <b class="wob"><span style="--d:0.74s">헝클어진</span> <span style="--d:0.97s">머리</span></b>를 낮게 묶어 <b class="wob"><span style="--d:1.11s">짧은</span> <span style="--d:1.34s">꽁지</span></b>가 나 있고, <b class="wob"><span style="--d:1.48s">긴</span> <span style="--d:1.71s">앞머리</span></b>가 눈가를 반쯤 가린다. 눈동자는 <b class="wob"><span style="--d:1.85s">자색과</span> <span style="--d:2.08s">흑색</span></b> 사이를 오가며, <b class="wob"><span style="--d:0.02s">눈</span> <span style="--d:0.25s">밑에</span> <span style="--d:0.48s">짙은</span> <span style="--d:0.71s">그늘과</span> <span style="--d:0.94s">작은</span> <span style="--d:1.17s">점</span></b>이 하나 있다. <b class="wob"><span style="--d:0.39s">핏기</span> <span style="--d:0.62s">없는</span> <span style="--d:0.85s">회백색</span> <span style="--d:1.08s">피부에</span></b> 입을 벌리면 송곳니가 드러난다.</p>
+      <p><b class="wob"><span style="--d:0.76s">은빛</span> <span style="--d:0.99s">십자가</span> <span style="--d:1.22s">귀걸이와</span> <span style="--d:1.45s">이어커프,</span> <span style="--d:1.68s">은색</span> <span style="--d:1.91s">인식표</span> <span style="--d:2.14s">두</span> <span style="--d:2.37s">장</span></b>을 걸었고, 은반지를 끼었으며 손톱 하나만 자홍색으로 칠했다. 깔끔하게 검정색 목티를 입고 그 위에 뱀파이어의 정석 셔츠를 입곤, 주름진 하카마풍 하의를 입는다.</p>
     </div>
   </div>
 </section>
@@ -303,10 +304,10 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
   <div class="wrap leaf">
     <div class="side"><h2 class="foil">Indole</h2><p class="sub">성격</p></div>
     <div class="traits">
-      <div class="trait"><h3><i>i.</i>뚱한</h3><p>느릿하고 낮은 말투에 표정 변화가 거의 없어 늘 뚱해 보인다. 화를 내는 법이 없는데, 본인 말로는 수행 중이라서.</p></div>
-      <div class="trait"><h3><i>ii.</i>엉뚱한</h3><p>조용히 있다가도 독초의 성분이나 광합성 이야기만 나오면 갑자기 진지하게 길게 늘어놓는다.</p></div>
-      <div class="trait"><h3><i>iii.</i>집요한</h3><p>흥미가 생긴 상대에게는 소리 없이 따라붙어 묻고 만지며, 거절당해도 다음 날 또 나타난다.</p></div>
-      <div class="trait"><h3><i>iv.</i>다 기억하는</h3><p>누가 언제 어디서 무엇을 했는지 전부 기억해 두었다가 필요할 때만 꺼낸다. 말끝을 자주 흐리고, 질문에는 질문으로 되받아친다.</p></div>
+      <div class="trait"><h3><i>i.</i>뚱한</h3><p><b class="wob"><span style="--d:0.41s">느릿하고</span> <span style="--d:0.64s">낮은</span> <span style="--d:0.87s">말투에</span> <span style="--d:1.10s">표정</span> <span style="--d:1.33s">변화가</span> <span style="--d:1.56s">거의</span> <span style="--d:1.79s">없어</span></b> 늘 뚱해 보인다. 화를 내는 법이 없는데, <b class="wob"><span style="--d:0.82s">본인</span> <span style="--d:1.05s">말로는</span> <span style="--d:1.28s">수행</span> <span style="--d:1.51s">중이라서.</span></b></p></div>
+      <div class="trait"><h3><i>ii.</i>엉뚱한</h3><p>조용히 있다가도 <b class="wob"><span style="--d:1.23s">독초의</span> <span style="--d:1.46s">성분이나</span> <span style="--d:1.69s">광합성</span> <span style="--d:1.92s">이야기</span></b>만 나오면 갑자기 진지하게 길게 늘어놓는다.</p></div>
+      <div class="trait"><h3><i>iii.</i>집요한</h3><p>흥미가 생긴 상대에게는 <b class="wob"><span style="--d:1.64s">소리</span> <span style="--d:1.87s">없이</span> <span style="--d:2.10s">따라붙어</span> <span style="--d:2.33s">묻고</span> <span style="--d:2.56s">만지며,</span></b> 거절당해도 다음 날 또 나타난다.</p></div>
+      <div class="trait"><h3><i>iv.</i>다 기억하는</h3><p>누가 언제 어디서 무엇을 했는지 <b class="wob"><span style="--d:2.05s">전부</span> <span style="--d:2.28s">기억해</span> <span style="--d:2.51s">두었다가</span> <span style="--d:0.14s">필요할</span> <span style="--d:0.37s">때만</span> <span style="--d:0.60s">꺼낸다.</span></b> 말끝을 자주 흐리고, 질문에는 질문으로 되받아친다.</p></div>
       <div class="trait"><h3><i>v.</i>소시민적인</h3><p>2500년을 살았으면서 바라는 건 작다. 조용한 방, 반쯤 찬 은단 케이스, 아무도 문을 두드리지 않는 밤. 큰일에는 끼지 않으려 하고, 손해 보는 건 질색하며, 남의 일에는 "제가 왜요?"부터 나온다.</p></div>
     </div>
   </div>
