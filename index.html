@@ -16,7 +16,7 @@
 <meta name="twitter:image" content="https://easydestiny.github.io/Silver/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400;1,6..96,500&family=Hahmlet:wght@200;300;500&family=Gowun+Batang&family=Nanum+Gothic:wght@800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400;1,6..96,500&family=Hahmlet:wght@200;300;500&family=Gowun+Batang:wght@400;700&family=Nanum+Gothic:wght@800&display=swap" rel="stylesheet">
 <style>
 /* VOICE hushed, luxurious, a little suspicious
    IDEA a private apothecary box of silver pills, opened under leaves in a greenhouse
@@ -120,6 +120,10 @@ h2{margin:0 0 8px;font:italic 400 clamp(28px,3.4vw,40px)/1.05 "Bodoni Moda",seri
 .leaf{display:grid;grid-template-columns:minmax(0,16em) minmax(0,1fr);gap:24px 56px;align-items:start}
 .leaf .side{position:sticky;top:28px}
 .look p{margin:0 0 1.1em;max-width:40em}
+.wob{display:inline-block;font-weight:700;color:#fff;text-shadow:0 0 10px rgba(236,232,255,.45),0 0 2px rgba(255,255,255,.6);animation:wob 2.6s ease-in-out var(--d,0s) infinite}
+@keyframes wob{0%,100%{transform:translate(0,0) rotate(0)}25%{transform:translate(.6px,-1px) rotate(-.6deg)}50%{transform:translate(-.5px,.8px) rotate(.5deg)}75%{transform:translate(.4px,-.4px) rotate(-.3deg)}}
+@media(prefers-reduced-motion:reduce){.wob{animation:none}}
+
 .bond{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:32px;align-items:center}
 .bpic{position:relative}
 .bpic::before{content:"";position:absolute;left:50%;top:6%;width:120%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,rgba(230,230,236,.28),transparent 65%)}
@@ -287,8 +291,8 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
   <div class="wrap leaf">
     <div class="side"><h2 class="foil">Aspetto</h2><p class="sub">외관</p></div>
     <div class="look">
-      <p>짙은 보랏빛의 헝클어진 머리를 낮게 묶어 짧은 꽁지가 나 있고, 긴 앞머리가 눈가를 반쯤 가린다. 눈동자는 자색과 흑색 사이를 오가며, 눈 밑에 짙은 그늘과 작은 점이 하나 있다. 핏기 없는 회백색 피부에 입을 벌리면 송곳니가 드러난다.</p>
-      <p>은빛 십자가 귀걸이와 이어커프, 은색 인식표 두 장을 걸었고, 은반지를 끼었으며 손톱 하나만 자홍색으로 칠했다. 검은 터틀넥 위에 검은 제복 코트를 걸치고, 주름진 하카마풍 하의를 입는다.</p>
+      <p><b class="wob" style="--d:0.37s">짙은 보랏빛</b>의 <b class="wob" style="--d:0.74s">헝클어진 머리</b>를 낮게 묶어 <b class="wob" style="--d:1.11s">짧은 꽁지</b>가 나 있고, <b class="wob" style="--d:1.48s">긴 앞머리</b>가 눈가를 반쯤 가린다. 눈동자는 <b class="wob" style="--d:1.85s">자색과 흑색</b> 사이를 오가며, <b class="wob" style="--d:0.02s">눈 밑에 짙은 그늘과 작은 점</b>이 하나 있다. <b class="wob" style="--d:0.39s">핏기 없는 회백색 피부에</b> 입을 벌리면 송곳니가 드러난다.</p>
+      <p><b class="wob" style="--d:0.76s">은빛 십자가 귀걸이와 이어커프, 은색 인식표 두 장</b>을 걸었고, 은반지를 끼었으며 손톱 하나만 자홍색으로 칠했다. 깔끔하게 검정색 목티를 입고 그 위에 뱀파이어의 정석 셔츠를 입곤, 주름진 하카마풍 하의를 입는다.</p>
     </div>
   </div>
 </section>
