@@ -148,9 +148,9 @@ h2{margin:0 0 8px;font:italic 400 clamp(28px,3.4vw,40px)/1.05 "Bodoni Moda",seri
 @media(max-width:600px){.warn>div{grid-template-columns:minmax(0,1fr)}}
 .warn h3{margin:0;display:flex;gap:10px;align-items:baseline;font:500 13px "Hahmlet",serif;color:var(--soft)}
 .warn h3 b{font:italic 400 30px/1 "Bodoni Moda",serif;color:var(--ink)}
-.warn ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
-.warn li{padding:4px 13px;border:1px solid rgba(204,204,210,.35);border-radius:999px;background:rgba(255,255,255,.04);font-size:14.5px;line-height:1.5}
-.warn .s li{border-color:rgba(200,50,127,.45)}
+.warn ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:2px 0}
+.warn li{font-size:15px;line-height:1.7}
+.warn li:not(:last-child)::after{content:"/";margin:0 .7em;color:#6f6f76}
 .warn .s li{color:#f1d6e5}
 .stats{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
 .stats div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
