@@ -38,9 +38,9 @@ img{max-width:100%;display:block}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){#leafBg,.stage img{animation:none}.rv{opacity:1;transform:none;transition:none}}
 #motes{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60}
-#nightBg{position:fixed;inset:0;background:url('bg-playlist.jpg') center/cover;filter:brightness(.8) saturate(1.1);opacity:0;transition:opacity .4s linear}
-#cityBg{position:fixed;inset:0;background:url('bg-kafka.jpg') center/cover;filter:brightness(.6) saturate(1.05);opacity:0;transition:opacity .4s linear}
-#leafBg{position:fixed;inset:0;background:url('bg-tulip.jpg') center/cover;filter:brightness(.42)}
+#nightBg{position:fixed;inset:0;background:url('bg-boat.jpg') center/cover;filter:brightness(.8) saturate(1.1);opacity:0;transition:opacity .4s linear}
+#cityBg{position:fixed;inset:0;background:url('bg-buddha.jpg') center/cover;filter:brightness(.6) saturate(1.05);opacity:0;transition:opacity .4s linear}
+#leafBg{position:fixed;inset:0;background:url('bg-lantern.jpg') center/cover;filter:brightness(.42)}
 .band{position:relative;padding-block:clamp(48px,7vw,104px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .wrap{max-width:1180px;margin:0 auto}
 .foil{background:var(--foil);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -49,7 +49,7 @@ img{max-width:100%;display:block}
 
 /* intro */
 .intro{position:fixed;inset:0;z-index:50;display:none;place-items:center;text-align:center;padding:24px;transition:opacity 2.4s ease,visibility 2.4s}
-.intro::before{content:"";position:absolute;inset:0;background:url('bg-tulip.jpg') center/cover;filter:brightness(.3)}
+.intro::before{content:"";position:absolute;inset:0;background:url('bg-buddha.jpg') center 30%/cover;filter:brightness(.3)}
 .intro::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 40%,transparent 0,rgba(8,8,9,.85) 75%)}
 .intro>div{position:relative;z-index:1}
 .js .intro{display:grid}
@@ -80,7 +80,7 @@ nav a:hover,nav a:focus-visible{color:#fff}
 
 /* hero */
 .hero{overflow:hidden;padding-bottom:0}
-.hero .sky{position:absolute;inset:0;background:url('bg-tulip.jpg') center 72%/cover;filter:brightness(.5)}
+.hero .sky{position:absolute;inset:0;background:url('bg-lantern.jpg') center 55%/cover;filter:brightness(.5)}
 .hero .sky::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,14,15,.2),rgba(14,14,15,.55) 60%,var(--bg))}
 #dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end}
@@ -253,11 +253,11 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
   <div class="wrap">
     <div class="label">
       <div class="top"><span>한단지몽&ensp;邯鄲之夢</span><span>뱀파이어&ensp;남성</span></div>
-      <p class="kw">은단  /  무용수  /  해커</p>
+      <p class="kw">은단  /  염주  /  해커</p>
       <h1 class="foil">Fiammetta Ortensia Francesca Belladonna</h1>
       <p class="kn">피암메타 오르텐시아 프란체스카 벨라돈나</p>
       <p class="catch foil">혀 밑에서 녹는 은빛 낮</p>
-      <blockquote>" 햇빛 약이에요. 하나 드실래요? 아, 이제는 저한테도 소용없지만요. "</blockquote>
+      <blockquote>" 은단 하나 드실래요? 염불할 때 하나씩 굴리는 거라 많이는 못 드려요. "</blockquote>
     </div>
     <div class="stage">
       <div class="halo" aria-hidden="true"></div>
@@ -269,7 +269,7 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
 <section class="facts" aria-label="기본 정보">
   <div class="wrap"><dl>
     <div><dt>애칭</dt><dd>피아</dd></div>
-    <div><dt>나이</dt><dd>2500살 추정</dd></div>
+    <div><dt>나이</dt><dd>2500살</dd></div>
     <div><dt>외관나이</dt><dd>25세</dd></div>
     <div><dt>성별</dt><dd>남성</dd></div>
     <div><dt>종족</dt><dd>뱀파이어</dd></div>
@@ -297,7 +297,7 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
   <div class="wrap leaf">
     <div class="side"><h2 class="foil">Indole</h2><p class="sub">성격</p></div>
     <div class="traits">
-      <div class="trait"><h3><i>i.</i>무심한</h3><p>느릿하고 낮은 말투에 표정 변화가 거의 없다. 매사 귀찮아하는 척한다.</p></div>
+      <div class="trait"><h3><i>i.</i>뚱한</h3><p>느릿하고 낮은 말투에 표정 변화가 거의 없어 늘 뚱해 보인다. 화를 내는 법이 없는데, 본인 말로는 수행 중이라서.</p></div>
       <div class="trait"><h3><i>ii.</i>엉뚱한</h3><p>조용히 있다가도 독초의 성분이나 광합성 이야기만 나오면 갑자기 진지하게 길게 늘어놓는다.</p></div>
       <div class="trait"><h3><i>iii.</i>집요한</h3><p>흥미가 생긴 상대에게는 소리 없이 따라붙어 묻고 만지며, 거절당해도 다음 날 또 나타난다.</p></div>
       <div class="trait"><h3><i>iv.</i>다 기억하는</h3><p>누가 언제 어디서 무엇을 했는지 전부 기억해 두었다가 필요할 때만 꺼낸다. 말끝을 자주 흐리고, 질문에는 질문으로 되받아친다.</p></div>
@@ -328,9 +328,9 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
   <div class="wrap leaf">
     <div class="side"><h2 class="foil">Avvertenze</h2><p class="sub">L / H / S</p></div>
     <div class="warn">
-      <div><h3><b>L</b>좋아하는 것</h3><ul><li>식물, 특히 독초</li><li>은단</li><li>밤에 혼자 추는 춤</li><li>담배</li><li>낡은 기계</li></ul></div>
-      <div><h3><b>H</b>싫어하는 것</h3><ul><li>시끄러운 곳</li><li>사람 피의 비린내</li><li>"별일 아니란다" 같은 어른의 말</li></ul></div>
-      <div class="s"><h3><b>S</b>무서워하는 것</h3><ul><li>햇빛</li><li>텅 빈 은단 케이스</li><li>아무도 이름을 불러 주지 않는 것</li></ul></div>
+      <div><h3><b>L</b>좋아하는 것</h3><ul><li>식물, 특히 독초</li><li>은단</li><li>새벽 염불</li><li>밤에 혼자 추는 춤</li><li>담배</li></ul></div>
+      <div><h3><b>H</b>싫어하는 것</h3><ul><li>시끄러운 곳</li><li>피의 비린내</li><li>뱀파이어들의 연회</li></ul></div>
+      <div class="s"><h3><b>S</b>무서워하는 것</h3><ul><li>피</li><li>햇빛</li><li>텅 빈 은단 케이스</li></ul></div>
     </div>
   </div>
 </section>
@@ -344,12 +344,14 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
       <div class="bday"><b class="foil">21&ensp;VI</b><span>6월 21일</span></div>
       <ul>
         <li>혈액형 O형.</li>
-        <li>이미 죽은 몸이다. 어떻게 죽었는지는 묻지 않으면 말하지 않고, 물어도 잘 말하지 않는다.</li>
-        <li>햇빛에 약해 은단을 '햇빛 약'으로 매일 먹었다. 죽은 지금도 습관처럼 입에 문다.</li>
-        <li>피보다 식물을 좋아한다.</li>
-        <li>살아 있을 땐 해커로 먹고살았다. 무용을 하며, 과학 중에서도 식물학과 화학을 좋아한다.</li>
-        <li>흡연자이며 담배 냄새는 은단으로 가린다.</li>
-        <li>긴 이름은 다른 뱀파이어들이 하나씩 붙여 준 것이다.</li>
+        <li>이름난 귀족 뱀파이어 가문에서 태어났다. 긴 이름은 가문의 뱀파이어들이 하나씩 붙여 준 것이다.</li>
+        <li>불교에 귀의했다. 피를 마시지 않는 이유를 물으면 "계율이라서요"라고 답한다.</li>
+        <li>피를 마시지 않아 아주 천천히 말라 갔고, 2500살에 죽었다. 이미 죽은 몸이다.</li>
+        <li>은단을 염주알처럼 하나씩 굴리며 염불을 왼다. 다 굴린 알은 입에 넣는다.</li>
+        <li>이곳을 연옥이라 부르면 "중음이라니까요..." 하고 굳이 고쳐 말한다.</li>
+        <li>살아 있을 땐 인간 세상에서 해커로 꽤 잘 먹고살았다. 무용을 하며, 식물학과 화학을 좋아한다.</li>
+        <li>흡연자다. 오계에 담배는 없다고 우긴다. 냄새는 은단으로 가린다.</li>
+        <li>십자가 귀걸이를 하고 다닌다. 물으면 "안 아프니까요. 그냥 예뻐서요."</li>
       </ul>
     </div>
   </div>
@@ -361,7 +363,8 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
   <div class="wrap leaf">
     <div class="side"><h2 class="foil">Contenuto</h2><p class="sub">소지품</p></div>
     <div class="items">
-      <div class="item"><small>Argento</small><h3>은단 케이스</h3><p>햇빛 약. 늘 반쯤 차 있다.</p></div>
+      <div class="item"><small>Argento</small><h3>은단 케이스</h3><p>은빛 알약. 염불 한 번에 한 알. 늘 반쯤 차 있다.</p></div>
+      <div class="item"><small>Mala</small><h3>염주</h3><p>손목에 감은 단주. 은단이 떨어지면 이걸 대신 굴린다.</p></div>
       <div class="item"><small>Macchina</small><h3>노트북</h3><p>살아 있을 때 먹고살던 밥줄.</p></div>
       <div class="item"><small>Fumo</small><h3>담배와 라이터</h3><p>냄새는 은단으로 덮는다.</p></div>
     </div>
@@ -373,7 +376,7 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
   <div class="wrap leaf">
     <div class="side"><h2 class="foil">Altro</h2><p class="sub">기타</p></div>
     <div class="look">
-      <p>살아 있을 땐 먼 곳에서 해커로 지냈다고 한다. 꽤 히키코모리처럼 살았고, 거점마다 집과 집사가 있었다. 그 집들은 지금 누가 지키고 있을까.</p>
+      <p>귀족 가문의 연회보다 인간 세상의 작은 방이 좋았다. 거점마다 집과 집사를 두고, 꽤 히키코모리처럼 조용히 살았다. 뱀파이어들 사이에선 피를 거부하는 수치였지만, 인간 세상에선 그럭저럭 잘 지냈다고 한다.</p>
     </div>
   </div>
 </section>
@@ -474,7 +477,7 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
 
   const mini=document.getElementById('mini'),say=document.getElementById('say');
   mini.querySelector('img').src=document.getElementById('miniSrc').src;
-  const lines=["...왜요. 죽은 사람 처음 봐요?","은단 하나 드실래요? 아, 이제 저도 소용없지만...","음. 아직 생각 중이에요... 죽은 거에 대해서요.","피요? ...안 먹는다니까요. 그래서 이렇게 된 거구.","흠. 햇빛이 이제 안 아프더라구요. 그게 좀... 이상해요.","그대, 방금 제 이름 불렀어요? ...아니면 됐구요.","뭐, 귀찮게 굴지 마세요... 아니 뭐, 조금은 괜찮구."];
+  const lines=["...왜요. 죽은 사람 처음 봐요?","은단 하나 드실래요? 아, 이제 저도 소용없지만...","여기요? 연옥 아니고 중음이라니까요...","피요? ...안 먹는다니까요. 계율이라서요. 그래서 이렇게 된 거구.","나무아미타불... 음. 방금 그거 세 번째 은단이었어요.","그대, 방금 제 이름 불렀어요? ...아니면 됐구요.","뭐, 귀찮게 굴지 마세요... 아니 뭐, 조금은 괜찮구."];
   let li=-1,sayT;
   mini.addEventListener('click',e=>{e.stopPropagation();li=(li+1)%lines.length;say.textContent=lines[li];say.classList.add('on');mini.classList.remove('pop');void mini.offsetWidth;mini.classList.add('pop');clearTimeout(sayT);sayT=setTimeout(()=>say.classList.remove('on'),3800);burst(e.clientX,e.clientY,10)});
   const burst=(bx,by,n)=>{if(still)return;for(let i=0;i<n;i++){const a=Math.random()*6.283,sp=Math.random()*2.2+.8;trail.push({x:bx,y:by,life:1,r:3+Math.random()*5,dx:Math.cos(a)*sp,dy:Math.sin(a)*sp-.6})}};
