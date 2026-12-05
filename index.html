@@ -221,14 +221,21 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
 @keyframes cue{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
 .handan::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 75% 40% at 50% 47%,rgba(8,8,11,.78),rgba(8,8,11,.35) 70%,transparent 100%)}
 .handan .hj{position:relative;display:flex;justify-content:center;gap:clamp(6px,2.4vw,26px);margin:0;font:200 clamp(64px,17vw,150px)/1 "Noto Serif KR",serif}
-.handan .hj span{display:inline-block;background:var(--foil);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;opacity:0;filter:blur(14px);transform:translateY(18px)}
-.handan.in .hj span{animation:dreamIn 2.4s cubic-bezier(.2,.7,.2,1) forwards,drift 7s ease-in-out infinite}
-.handan.in .hj span:nth-child(2){animation-delay:.45s,2.85s}
-.handan.in .hj span:nth-child(3){animation-delay:.9s,3.3s}
-.handan.in .hj span:nth-child(4){animation-delay:1.35s,3.75s}
-.handan.in .hj span:nth-child(1){animation-delay:0s,2.4s}
-@keyframes dreamIn{to{opacity:1;filter:blur(0);transform:none}}
-@keyframes drift{0%,100%{opacity:1;filter:blur(0);transform:none}50%{opacity:.7;filter:blur(1.2px);transform:translateY(-6px)}}
+.handan .hj span{position:relative;display:inline-block;background:var(--foil);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;opacity:0}
+.handan.in .hj span{animation:flickIn .9s steps(6,end) forwards}
+.handan.in .hj span:nth-child(2){animation-delay:.35s}
+.handan.in .hj span:nth-child(3){animation-delay:.7s}
+.handan.in .hj span:nth-child(4){animation-delay:1.05s}
+@keyframes flickIn{0%{opacity:0}20%{opacity:.8}35%{opacity:.1}55%{opacity:1}70%{opacity:.3}100%{opacity:1}}
+.handan .hj span::before,.handan .hj span::after{content:attr(data-t);position:absolute;inset:0;pointer-events:none;opacity:0;-webkit-text-fill-color:currentColor}
+.handan .hj span::before{color:#d23a8c;transform:translateX(-3px)}
+.handan .hj span::after{color:#9fd8ff;transform:translateX(3px)}
+.handan .hj span.zap::before{opacity:.85;animation:hz1 .38s steps(2,end)}
+.handan .hj span.zap::after{opacity:.75;animation:hz2 .38s steps(2,end)}
+.handan.lit .hj span{animation:none;opacity:1}
+.handan .hj span.zap{filter:contrast(1.4)}
+@keyframes hz1{0%{clip-path:inset(8% 0 62% 0)}33%{clip-path:inset(52% 0 22% 0);transform:translateX(-6px)}66%{clip-path:inset(30% 0 48% 0);transform:translateX(4px)}100%{clip-path:inset(78% 0 6% 0)}}
+@keyframes hz2{0%{clip-path:inset(66% 0 12% 0)}33%{clip-path:inset(14% 0 70% 0);transform:translateX(6px)}66%{clip-path:inset(44% 0 30% 0);transform:translateX(-4px)}100%{clip-path:inset(4% 0 86% 0)}}
 .handan .hg{position:relative;margin:22px 0 0;font:300 clamp(14px,1.8vw,17px) "Hahmlet",serif;letter-spacing:1.2em;padding-left:1.2em;color:#cfcfd6}
 .handan .rule2{position:relative;width:min(220px,50vw);height:1px;margin:26px auto;background:linear-gradient(90deg,transparent,#a5aaa5,transparent)}
 .handan .mean{position:relative;margin:0;font:500 clamp(16px,2.2vw,21px)/1.6 "Noto Serif KR",serif;letter-spacing:.08em}
@@ -237,7 +244,7 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
 .handan.in .born{opacity:1}
 .handan .mean,.handan .hg,.handan .orig,.handan .rule2{opacity:0;transition:opacity 2s ease 2.2s}
 .handan.in .mean,.handan.in .hg,.handan.in .orig,.handan.in .rule2{opacity:1}
-@media(prefers-reduced-motion:reduce){.handan .hj span{opacity:1;filter:none;transform:none;animation:none!important}.handan .mean,.handan .hg,.handan .orig,.handan .rule2{opacity:1;transition:none}}
+@media(prefers-reduced-motion:reduce){.handan .hj span{opacity:1;animation:none!important}.handan .hj span::before,.handan .hj span::after{display:none}.handan .mean,.handan .hg,.handan .orig,.handan .rule2{opacity:1;transition:none}}
 #bgmToggle{position:fixed;left:18px;bottom:18px;z-index:70;display:flex;align-items:center;gap:10px;padding:6px 16px 6px 6px;border-radius:999px;background:rgba(16,16,18,.78);border:1px solid rgba(204,204,210,.4);color:#dfe3dc;font:300 13px "Hahmlet",serif;cursor:pointer;backdrop-filter:blur(6px);transition:background .4s}
 #bgmToggle .disc{position:relative;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#111 0 18%,transparent 19%),repeating-radial-gradient(circle,#1c1c20 0 2px,#2a2a30 2px 3px),#222;box-shadow:inset 0 0 0 1px rgba(255,255,255,.15)}
 #bgmToggle .disc::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 30deg,transparent 0 20%,rgba(255,255,255,.18) 25%,transparent 32% 70%,rgba(255,255,255,.12) 75%,transparent 82%)}
@@ -283,7 +290,7 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
 </div>
 
 <section class="handan" id="handan" aria-label="한단지몽">
-  <p class="hj" lang="zh-Hant"><span>邯</span><span>鄲</span><span>之</span><span>夢</span></p>
+  <p class="hj" lang="zh-Hant"><span data-t="邯">邯</span><span data-t="鄲">鄲</span><span data-t="之">之</span><span data-t="夢">夢</span></p>
   <p class="hg">한단지몽</p>
   <div class="rule2" aria-hidden="true"></div>
   <p class="mean">인생의 부귀영화가 덧없고 허황함.</p>
@@ -527,7 +534,8 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
   mini.addEventListener('click',e=>{e.stopPropagation();li=(li+1)%lines.length;say.textContent=lines[li];say.classList.add('on');mini.classList.remove('pop');void mini.offsetWidth;mini.classList.add('pop');clearTimeout(sayT);sayT=setTimeout(()=>say.classList.remove('on'),3800);burst(e.clientX,e.clientY,10)});
   const burst=(bx,by,n)=>{if(still)return;for(let i=0;i<n;i++){const a=Math.random()*6.283,sp=Math.random()*2.2+.8;trail.push({x:bx,y:by,life:1,r:3+Math.random()*5,dx:Math.cos(a)*sp,dy:Math.sin(a)*sp-.6})}};
   addEventListener('click',e=>{if(!e.target.closest('button'))burst(e.clientX,e.clientY,14)});
-  const hd=document.getElementById('handan');setTimeout(()=>hd.classList.add('in'),2200);
+  const hd=document.getElementById('handan');setTimeout(()=>hd.classList.add('in'),2200);setTimeout(()=>hd.classList.add('lit'),3300);
+  if(!still){const hs=[...hd.querySelectorAll('.hj span')];setTimeout(()=>setInterval(()=>{const n=Math.random()<.3?2:1;for(let k=0;k<n;k++){const el=hs[Math.floor(Math.random()*hs.length)];el.classList.remove('zap');void el.offsetWidth;el.classList.add('zap');setTimeout(()=>el.classList.remove('zap'),400)}},850),3600)}
   let lastT=0;
   addEventListener('pointermove',e=>{if(still)return;const now=performance.now();if(now-lastT<28)return;lastT=now;trail.push({x:e.clientX,y:e.clientY,life:1,r:2+Math.random()*4,dx:(Math.random()-.5)*.6,dy:-Math.random()*.6-.2});if(trail.length>60)trail.shift()},{passive:true});
 }
