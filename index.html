@@ -97,7 +97,7 @@ nav a:hover,nav a:focus-visible{color:#fff}
 .halo::before,.halo::after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.5)}
 .halo::before{inset:-14px}
 .halo::after{inset:-34px;border-color:rgba(212,212,218,.18)}
-.stage img{position:relative;width:100%;height:auto;max-width:520px;filter:drop-shadow(0 24px 40px rgba(0,0,0,.6))}
+.stage img{position:relative;width:78%;height:auto;max-width:430px;filter:drop-shadow(0 24px 40px rgba(0,0,0,.6));-webkit-mask-image:radial-gradient(ellipse 72% 68% at 50% 47%,#000 74%,transparent 100%);mask-image:radial-gradient(ellipse 72% 68% at 50% 47%,#000 74%,transparent 100%)}
 .stage::after{content:"";position:absolute;left:-10%;right:-10%;bottom:0;height:18%;background:linear-gradient(transparent,var(--bg))}
 
 .facts{position:relative;border-block:1px solid var(--line);background:var(--deep);padding:26px max(5vw,16px)}
@@ -223,7 +223,7 @@ footer .fine{margin-top:10px;font-size:13px;color:#76767c}
 @media(max-width:700px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.label{padding-bottom:0}.halo::before,.halo::after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.5)}
 .halo::before{inset:-14px}
 .halo::after{inset:-34px;border-color:rgba(212,212,218,.18)}
-.stage img{max-width:420px}.cells,.traits,.warn,.items{grid-template-columns:minmax(0,1fr)}}
+.stage img{max-width:340px}.cells,.traits,.warn,.items{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.pill{animation:none}.intro{transition:none}.cell{transition:none}}
 </style>
 </head>
